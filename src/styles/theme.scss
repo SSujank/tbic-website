@@ -1,0 +1,19 @@
+// Owner: Yaduraj. Set TBIC colours and fonts here BEFORE importing Bootstrap.
+$primary: #5b2a86; // placeholder purple - replace with TBIC brand colour
+$secondary: #f2a541; // placeholder - replace
+$font-family-sans-serif:
+  system-ui,
+  -apple-system,
+  'Segoe UI',
+  Roboto,
+  Arial,
+  sans-serif;
+$font-size-base: 1.0625rem; // slightly larger for readability
+
+@import 'bootstrap/scss/bootstrap';
+
+// Global accessibility: always show a clear focus ring
+:focus-visible {
+  outline: 3px solid $secondary;
+  outline-offset: 2px;
+}

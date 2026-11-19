@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "Community Picnic",
+    "type": "Social",
+    "date": "2027-02-14",
+    "time": "11:00",
+    "location": "Parramatta Park",
+    "capacity": 60,
+    "registered": 24,
+    "description": "A relaxed picnic for members, families and carers."
+  },
+  {
+    "id": 2,
+    "title": "Peer Support Workshop",
+    "type": "Workshop",
+    "date": "2027-02-28",
+    "time": "14:00",
+    "location": "Online (Teams)",
+    "capacity": 30,
+    "registered": 12,
+    "description": "A guided peer support session."
+  }
+]
