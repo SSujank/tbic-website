@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "resourceId": 1,
+    "savedAt": "@-14"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "resourceId": 2,
+    "savedAt": "@-31"
+  },
+  {
+    "id": 3,
+    "userId": 3,
+    "resourceId": 6,
+    "savedAt": "@-20"
+  }
+]

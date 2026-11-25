@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "TBIC Admin",
+    "email": "admin@test.com",
+    "role": "admin",
+    "phone": "0493 110 693",
+    "suburb": "Elanora QLD",
+    "joined": "@-620",
+    "active": true,
+    "contactPref": "email",
+    "bio": "Site administrator for The Brain Injury Community.",
+    "password": "password123"
+  },
+  {
+    "id": 2,
+    "name": "Sam Miller",
+    "email": "member@test.com",
+    "role": "member",
+    "phone": "0400 000 002",
+    "suburb": "Wynnum QLD",
+    "joined": "@-260",
+    "active": true,
+    "contactPref": "email",
+    "bio": "Brain injury survivor since 2019. I love the picnics and a good cup of tea.",
+    "password": "password123"
+  },
+  {
+    "id": 3,
+    "name": "Priya Nair",
+    "email": "priya@example.com",
+    "role": "member",
+    "phone": "0400 000 003",
+    "suburb": "Ballina NSW",
+    "joined": "@-310",
+    "active": true,
+    "contactPref": "sms",
+    "bio": "Carer for my husband. Happy to chat with other carers.",
+    "password": "password123"
+  },
+  {
+    "id": 4,
+    "name": "Jordan Lee",
+    "email": "jordan@example.com",
+    "role": "member",
+    "phone": "0400 000 004",
+    "suburb": "Gold Coast QLD",
+    "joined": "@-12",
+    "active": true,
+    "contactPref": "email",
+    "bio": "",
+    "password": "password123"
+  },
+  {
+    "id": 5,
+    "name": "Chris Adams",
+    "email": "chris@example.com",
+    "role": "member",
+    "phone": "0400 000 005",
+    "suburb": "Logan QLD",
+    "joined": "@-520",
+    "active": false,
+    "contactPref": "phone",
+    "bio": "",
+    "password": "password123"
+  },
+  {
+    "id": 6,
+    "name": "Mei Lin",
+    "email": "mei@example.com",
+    "role": "member",
+    "phone": "0400 000 006",
+    "suburb": "Tweed Heads NSW",
+    "joined": "@-95",
+    "active": true,
+    "contactPref": "email",
+    "bio": "Occupational therapist and proud TBIC volunteer.",
+    "password": "password123"
+  },
+  {
+    "id": 7,
+    "name": "TBIC Support Team",
+    "email": "info@tbic.org.au",
+    "role": "admin",
+    "phone": "0493 110 693",
+    "suburb": "",
+    "joined": "@-900",
+    "active": true,
+    "contactPref": "email",
+    "bio": "Questions about events, membership or workshops? Message us here.",
+    "password": "password123"
+  }
+]

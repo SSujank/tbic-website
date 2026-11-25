@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "fromId": 7,
+    "toId": 2,
+    "body": "Hi Sam, thanks for registering for the Wynnum picnic! Let us know if you need anything on the day.",
+    "date": "@-1 15:10",
+    "read": false
+  },
+  {
+    "id": 2,
+    "fromId": 3,
+    "toId": 2,
+    "body": "Hi Sam! Will you be at the Wynnum picnic? My husband would love to meet you.",
+    "date": "@-3 09:40",
+    "read": true
+  },
+  {
+    "id": 3,
+    "fromId": 2,
+    "toId": 3,
+    "body": "Yes, I'll be there with my sister. See you both there!",
+    "date": "@-3 11:02",
+    "read": true
+  },
+  {
+    "id": 4,
+    "fromId": 6,
+    "toId": 3,
+    "body": "Hi Priya, the carers' resource you asked about is now in the library.",
+    "date": "@-7 14:00",
+    "read": true
+  }
+]

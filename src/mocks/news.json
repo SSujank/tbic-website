@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Picnics are coming to Logan",
+    "date": "@-4",
+    "status": "published",
+    "author": "TBIC Team",
+    "category": "Events",
+    "summary": "Our newest Picnic in the Park location will meet on the second Tuesday of every month.",
+    "body": "We are excited to announce that Picnic in the Park is coming to Logan! Picnics will be held on the second Tuesday of every month from 11am to 2pm.\n\nEveryone living with brain injury, along with family, friends and support people, is welcome. Tickets are $5 per person and companion cards are accepted.\n\nRegister on our Events page so we can plan food and seating."
+  },
+  {
+    "id": 2,
+    "title": "Service Provider Workshops for 2027",
+    "date": "@-11",
+    "status": "published",
+    "author": "TBIC Team",
+    "category": "Workshops",
+    "summary": "Book our \"Brain Injury – Validation and Language\" workshop for your team next year.",
+    "body": "Our interactive workshop helps health care providers and families better understand people living with brain injury, with a focus on validation and respectful language.\n\nThe workshop runs for about three hours and suits groups of up to 20. It can be delivered at your workplace, as part of a professional development day, or as a stand-alone event.\n\nTo book, call 0493 110 693 or email info@tbic.org.au."
+  },
+  {
+    "id": 3,
+    "title": "Volunteers wanted on the Sunshine Coast",
+    "date": "@-26",
+    "status": "published",
+    "author": "TBIC Team",
+    "category": "Get involved",
+    "summary": "Help us grow our community on the Sunshine Coast by joining our volunteer team.",
+    "body": "Our volunteers help run events, welcome new members and keep our community connected.\n\nWe are looking for friendly people on the Sunshine Coast who can give a few hours every two weeks. No experience needed — just kindness and reliability.\n\nVisit our Get Involved page to register your interest."
+  },
+  {
+    "id": 4,
+    "title": "Our new member portal is here",
+    "date": "@-40",
+    "status": "published",
+    "author": "TBIC Team",
+    "category": "Updates",
+    "summary": "Register for events, save resources and message other members in one secure place.",
+    "body": "Our new member portal makes it easier to stay involved with TBIC.\n\nWith a free account you can register for picnics and workshops in a few clicks, save helpful resources, message other members and our team, and update your own contact preferences at any time.\n\nCreate your free account today."
+  },
+  {
+    "id": 5,
+    "title": "Draft: Summer events calendar",
+    "date": "@-1",
+    "status": "draft",
+    "author": "TBIC Admin",
+    "category": "Events",
+    "summary": "Not yet published.",
+    "body": "Summer events will be announced soon."
+  }
+]

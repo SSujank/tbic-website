@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "postId": 1,
+    "userId": 6,
+    "body": "A quiet room he can step into works wonders. Agree on a signal beforehand so he can leave without explaining.",
+    "date": "@-2 21:00",
+    "hidden": false
+  },
+  {
+    "id": 2,
+    "postId": 1,
+    "userId": 2,
+    "body": "Shorter visits help me. I go for lunch and leave before the evening gets loud.",
+    "date": "@-1 08:45",
+    "hidden": false
+  },
+  {
+    "id": 3,
+    "postId": 2,
+    "userId": 3,
+    "body": "So lovely to meet you there, Sam!",
+    "date": "@-7 09:00",
+    "hidden": false
+  },
+  {
+    "id": 4,
+    "postId": 3,
+    "userId": 2,
+    "body": "I use my phone's built-in reminders with a loud alarm. Nothing fancy.",
+    "date": "@-14 12:20",
+    "hidden": false
+  }
+]

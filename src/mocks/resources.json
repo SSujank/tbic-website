@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Managing fatigue after brain injury",
+    "categoryId": 1,
+    "format": "Article",
+    "minutes": 4,
+    "date": "@-3",
+    "status": "published",
+    "summary": "Why fatigue is so common after brain injury, and everyday ways to plan your energy.",
+    "body": "Fatigue is one of the most common effects of brain injury. It is not the same as ordinary tiredness: it can come on quickly, and rest does not always fix it.\n\n## Plan your energy\nThink of your energy like money in a bank account. Some activities cost a lot, others cost little. Try spreading the big ones across the week instead of doing them all on one day.\n\n## Build in breaks\nShort, regular breaks work better than one long rest once you are exhausted. Set a timer if you lose track of time.\n\n## Notice your patterns\nA simple diary of what you did and how you felt can show which times of day suit you best.\n\n## Talk to your health team\nIf fatigue is getting in the way of daily life, talk to your GP or rehabilitation team. They can check for other causes and suggest strategies that suit you."
+  },
+  {
+    "id": 2,
+    "title": "A carer's guide to communication",
+    "categoryId": 2,
+    "format": "PDF guide",
+    "minutes": 6,
+    "date": "@-30",
+    "status": "published",
+    "summary": "Simple ways to make conversations easier and less tiring for everyone.",
+    "body": "Changes in communication are common after brain injury. Small adjustments can make a big difference.\n\n## Keep it simple\nUse short sentences and ask one question at a time. Give the person time to answer.\n\n## Reduce distractions\nTurn off the TV or move to a quieter space for important conversations.\n\n## Validate, don't correct\nAcknowledge how the person feels before problem-solving. Feeling heard builds trust.\n\n## Look after yourself too\nCaring is demanding. Connecting with other carers at TBIC events can help you feel less alone."
+  },
+  {
+    "id": 3,
+    "title": "Understanding memory changes",
+    "categoryId": 1,
+    "format": "Article",
+    "minutes": 5,
+    "date": "@-45",
+    "status": "published",
+    "summary": "Common memory changes and practical tools that can help.",
+    "body": "Many people notice changes to their memory after a brain injury, especially remembering new information.\n\n## Use external memory aids\nCalendars, phone reminders, notebooks and whiteboards take the pressure off your memory.\n\n## Keep things in the same place\nA 'home' for keys, wallet and phone saves time and stress.\n\n## Repeat and link\nRepeating information and linking it to something you already know can help it stick.\n\nIf memory changes are affecting your safety or independence, talk to your GP or rehabilitation team."
+  },
+  {
+    "id": 4,
+    "title": "Getting started with the NDIS",
+    "categoryId": 4,
+    "format": "Article",
+    "minutes": 7,
+    "date": "@-60",
+    "status": "published",
+    "summary": "An introduction to the NDIS for people with brain injury and their families.",
+    "body": "The National Disability Insurance Scheme (NDIS) funds supports for eligible Australians with a permanent and significant disability, which can include brain injury.\n\n## Check eligibility\nThe NDIS website has an eligibility checklist. Your GP or treating team can help with the evidence you need.\n\n## Think about your goals\nPlans are built around your goals, such as returning to social activities, building independence or getting back to work.\n\n## Ask for help\nLocal area coordinators and support coordinators can guide you through the process. TBIC can point you to services in your area — just contact us."
+  },
+  {
+    "id": 5,
+    "title": "Validation and language: a quick guide for support workers",
+    "categoryId": 3,
+    "format": "PDF guide",
+    "minutes": 5,
+    "date": "@-80",
+    "status": "published",
+    "summary": "Key ideas from our Service Provider Workshop, in a one-page summary.",
+    "body": "People living with brain injury often tell us the hardest part is not being believed or understood.\n\n## What validation means\nValidation is recognising and accepting someone's experience as real for them, even when it is invisible to you.\n\n## Language matters\nAvoid phrases like 'but you look fine' or 'everyone forgets things'. They can make people feel dismissed.\n\n## Want the full workshop?\nOur three-hour interactive workshop can be run at your workplace. Contact info@tbic.org.au to book."
+  },
+  {
+    "id": 6,
+    "title": "Looking after yourself as a carer",
+    "categoryId": 2,
+    "format": "Article",
+    "minutes": 4,
+    "date": "@-95",
+    "status": "published",
+    "summary": "Caring is easier when you have support too.",
+    "body": "Carers often put their own needs last. Over time this can lead to exhaustion.\n\n## Take regular breaks\nEven short breaks help. Ask family, friends or services about respite options.\n\n## Stay connected\nTBIC picnics and online catch-ups welcome carers and family members.\n\n## Know where to get help\nIf you are struggling, talk to your GP. In an emergency, call 000."
+  }
+]

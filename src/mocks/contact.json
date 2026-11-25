@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Helen Brown",
+    "email": "helen@example.com",
+    "phone": "",
+    "topic": "Workshops",
+    "message": "Hi, could you run your workshop for our team of 15 support workers in February?",
+    "date": "@-1 11:20",
+    "status": "new"
+  },
+  {
+    "id": 2,
+    "name": "Tom Nguyen",
+    "email": "tom@example.com",
+    "phone": "0400 111 222",
+    "topic": "Volunteering",
+    "message": "I'd love to volunteer at the Gold Coast picnics. I'm free most Fridays.",
+    "date": "@-5 17:45",
+    "status": "new"
+  },
+  {
+    "id": 3,
+    "name": "Lisa Park",
+    "email": "lisa@example.com",
+    "phone": "",
+    "topic": "General enquiry",
+    "message": "Is there a picnic near Toowoomba coming up?",
+    "date": "@-16 09:05",
+    "status": "replied"
+  }
+]

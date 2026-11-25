@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "text": "Your registration for Wynnum Picnic in the Park is confirmed.",
+    "date": "@-12 10:00",
+    "read": false,
+    "link": "/dashboard/events"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "text": "New message from TBIC Support Team.",
+    "date": "@-1 15:10",
+    "read": false,
+    "link": "/dashboard/messages"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "text": "You're on the waitlist for Brain Injury – Validation and Language Workshop. We'll let you know if a place opens up.",
+    "date": "@-4 08:30",
+    "read": true,
+    "link": "/dashboard/events"
+  }
+]
