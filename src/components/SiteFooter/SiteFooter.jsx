@@ -24,7 +24,21 @@ export default function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="container">
-        <div className="row g-4">
+        <div className="site-footer-cta">
+          <div>
+            <h2>You don't have to do this alone.</h2>
+            <p className="mb-0">Free membership for people with brain injury, their families and carers.</p>
+          </div>
+          <div className="d-flex flex-wrap gap-2">
+            <Link to="/register" className="btn btn-light-pill btn-lg">
+              Join the community
+            </Link>
+            <Link to="/contact" className="btn btn-glass btn-lg">
+              Talk to us
+            </Link>
+          </div>
+        </div>
+        <div className="row g-4 g-lg-5">
           <div className="col-lg-5">
             <Link to="/" className="site-footer-brand">
               <Logo size="lg" />
@@ -54,7 +68,7 @@ export default function SiteFooter() {
               </a>
             </div>
           </div>
-          <nav className="col-6 col-lg-2" aria-label="Footer">
+          <nav className="col-sm-6 col-lg-2" aria-label="Footer">
             <h2>Explore</h2>
             <ul className="list-unstyled">
               <li className="mb-2">
@@ -80,7 +94,7 @@ export default function SiteFooter() {
               </li>
             </ul>
           </nav>
-          <div className="col-6 col-lg-2">
+          <div className="col-sm-6 col-lg-2">
             <h2>Contact</h2>
             <ul className="list-unstyled">
               <li className="mb-2">
@@ -106,13 +120,16 @@ export default function SiteFooter() {
               and meet. We pay our respects to Elders past, present and emerging, and recognise
               Aboriginal and Torres Strait Islander peoples' continuing connection to Country.
             </p>
-            <p className="small mb-0">
-              Registered charity with the Australian Charities and Not-for-profits Commission
-              (ACNC).
-            </p>
+            <div className="site-footer-charity">
+              <img src="/images/registered-charity.svg" alt="ACNC Registered Charity" width="72" height="72" />
+              <p className="small mb-0">
+                Registered charity with the Australian Charities and Not-for-profits Commission. Donations over
+                $2 are tax deductible.
+              </p>
+            </div>
           </div>
         </div>
-        <hr className="border-light opacity-25 my-4" />
+        <hr className="site-footer-rule" />
         <div className="d-flex flex-wrap justify-content-between gap-2 small">
           <span>
             © {new Date().getFullYear()} The Brain Injury Community Inc. All rights reserved.

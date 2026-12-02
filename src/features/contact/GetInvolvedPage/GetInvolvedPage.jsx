@@ -18,8 +18,8 @@ export default function GetInvolvedPage() {
       <PageHero
         title="Get Involved"
         lead="Volunteer, become a member, donate or take part in research — there's a way for everyone to help."
-        image="/images/expo-selfie.jpg"
-        imageAlt="Smiling TBIC volunteers at a community expo"
+        image="/images/get-involved-team.jpg"
+        imageAlt="Smiling TBIC volunteers at their expo stand"
       />
 
       <div className="container pb-5">

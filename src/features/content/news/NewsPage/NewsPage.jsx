@@ -14,8 +14,8 @@ export default function NewsPage() {
       <PageHero
         title="Latest News"
         lead="What's happening across The Brain Injury Community — events, awards and updates."
-        image="/images/expo-stand.jpg"
-        imageAlt="TBIC volunteers at their stand at a disability expo"
+        image="/images/angela-expo-talk.jpg"
+        imageAlt="TBIC speaking on stage at a disability expo"
       />
       <div className="container pb-5">
       {loading && <Loading />}

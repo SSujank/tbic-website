@@ -58,8 +58,8 @@ export default function EventsPage() {
       <PageHero
         title="Events"
         lead="Community picnics, workshops and member events. Browse what's coming up and register online — confirmation and reminders are sent straight to your inbox."
-        image="/images/picnic-lunch.jpg"
-        imageAlt="Members sharing a picnic lunch together"
+        image="/images/events-picnic.jpg"
+        imageAlt="Members relaxing together on picnic rugs in the park"
       />
       <section className="section-aqua py-4">
         <div className="container">

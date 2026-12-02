@@ -13,7 +13,7 @@ export default function ContactPage() {
       <PageHero
         title="Contact Us"
         lead="We're a small team — we reply to every message within 2 business days."
-        image="/images/staff-welcome.jpg"
+        image="/images/angela.jpg"
         imageAlt="A smiling TBIC team member"
       />
       <div className="container pb-5">

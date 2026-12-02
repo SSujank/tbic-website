@@ -6,6 +6,9 @@ import PageSidebar from '@/components/PageSidebar/PageSidebar';
 import './AboutPage.css';
 
 const GALLERY = [
+  { src: '/images/community-evening.jpg', alt: 'Members enjoying an evening get-together by the water' },
+  { src: '/images/events-picnic.jpg', alt: 'Members relaxing on picnic rugs at a Picnic in the Park' },
+  { src: '/images/sailability.jpg', alt: 'Colourful sailing dinghies on the water at a Sailability day' },
   { src: '/images/picnic-lunch.jpg', alt: 'Members sharing lunch at a Picnic in the Park' },
   { src: '/images/expo-selfie.jpg', alt: 'TBIC volunteers having fun at an expo' },
   { src: '/images/community-ride.jpg', alt: 'Members on a community bike ride beside a TBIC banner' },
@@ -25,7 +28,7 @@ export default function AboutPage() {
 
   return (
     <div className="page-about">
-      <PageHero title="About" image="/images/staff-welcome.jpg" imageAlt="A smiling TBIC team member in a TBIC shirt" />
+      <PageHero title="About" image="/images/team-finalist.jpg" imageAlt="TBIC team members celebrating with a community award certificate" />
 
       <div className="container pb-5">
         <div className="row g-4 g-lg-5">

@@ -1,24 +1,55 @@
 .site-footer {
   margin-top: auto;
   padding: 3.5rem 0 1.5rem;
-  background: var(--tbic-gradient);
-  color: rgba(255, 255, 255, 0.95);
+  background:
+    radial-gradient(60rem 30rem at 110% 0%, rgba(0, 161, 154, 0.28), transparent 60%),
+    radial-gradient(40rem 30rem at -10% 100%, rgba(40, 56, 144, 0.6), transparent 60%),
+    var(--tbic-night);
+  color: rgba(255, 255, 255, 0.88);
 }
 .site-footer a {
   color: #fff;
+  text-decoration-color: rgba(255, 255, 255, 0.4);
+}
+.site-footer a:hover {
+  text-decoration-color: #fff;
 }
 .site-footer h2 {
   color: #fff;
-  font-size: 1.05rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 1rem;
+}
+
+/* Call-to-action band that sits on top of the footer */
+.site-footer-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2.5rem;
+  margin-bottom: 3.5rem;
+  border-radius: 2rem;
+  background: var(--tbic-gradient);
+  box-shadow: var(--tbic-shadow-lg);
+}
+.site-footer .site-footer-cta h2 {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  text-transform: none;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
 }
 
 /* Logo sits on a white badge so its navy and teal stay visible */
 .site-footer-brand {
   display: inline-flex;
   background: #fff;
-  border-radius: 1rem;
-  padding: 0.6rem 0.9rem;
-  margin-bottom: 1rem;
+  border-radius: 1.25rem;
+  padding: 0.7rem 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .site-footer-social {
@@ -29,12 +60,41 @@
 .site-footer-social a {
   display: inline-flex;
   align-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 50rem;
-  padding: 0.35rem 0.9rem;
+  padding: 0.4rem 1rem;
   font-size: 0.95rem;
   text-decoration: none;
+  transition: background-color 0.2s;
 }
 .site-footer-social a:hover {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.site-footer-charity {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+}
+.site-footer-charity img {
+  flex-shrink: 0;
+}
+.site-footer .btn-light-pill {
+  color: var(--tbic-heading);
+}
+.site-footer .btn-light-pill:hover {
+  color: #fff;
+}
+.site-footer .btn {
+  text-decoration: none;
+}
+.site-footer li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.site-footer-rule {
+  border-color: rgba(255, 255, 255, 0.15);
+  opacity: 1;
+  margin: 2.5rem 0 1.25rem;
 }

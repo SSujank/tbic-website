@@ -1,39 +1,88 @@
+/* Inner-page banner: soft aqua wash with colour glows, big title, dome photo with a ring. */
 .page-hero {
-  padding: 2.5rem 0 3rem;
-  background: #fff;
+  position: relative;
+  overflow: hidden;
+  padding: 3rem 0 4rem;
+  margin-bottom: 3rem;
+  background:
+    radial-gradient(40rem 24rem at 95% -10%, rgba(0, 161, 154, 0.22), transparent 60%),
+    radial-gradient(36rem 26rem at -5% 110%, rgba(40, 56, 144, 0.14), transparent 60%),
+    linear-gradient(180deg, #f3faf9 0%, #ffffff 100%);
 }
 
 .page-hero-crumbs {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
   gap: 0.5rem;
   list-style: none;
-  padding: 0;
-  margin: 0 0 1rem;
-  font-size: 0.95rem;
-  color: var(--tbic-teal);
+  padding: 0.35rem 0.9rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.9rem;
+  background: #fff;
+  border: 1px solid var(--tbic-border);
+  border-radius: 50rem;
+  box-shadow: var(--tbic-shadow-sm);
+  color: var(--tbic-heading);
+  font-weight: 500;
 }
 .page-hero-crumbs li + li::before {
-  content: '/';
+  content: '›';
   margin-right: 0.5rem;
   color: var(--tbic-muted);
 }
 .page-hero-crumbs a {
   color: var(--tbic-ink);
+  text-decoration: none;
+}
+.page-hero-crumbs a:hover {
+  text-decoration: underline;
 }
 
 .page-hero-title {
-  font-size: clamp(2.4rem, 5vw, 3.75rem);
-  font-weight: 800;
-  line-height: 1.1;
-  color: #24675f;
+  font-size: clamp(2.5rem, 5.5vw, 4.25rem);
+  color: var(--tbic-heading);
   margin-bottom: 1rem;
 }
 .page-hero-lead {
   font-size: 1.2rem;
   max-width: 34rem;
+  color: var(--tbic-muted);
 }
 
+.page-hero-media {
+  position: relative;
+  padding: 0.75rem;
+}
+/* Thin ring offset behind the dome */
+.page-hero-media::before {
+  content: '';
+  position: absolute;
+  inset: 0 -0.25rem -0.5rem 1.5rem;
+  border: 2px solid rgba(0, 161, 154, 0.35);
+  border-radius: 50% 50% 0 0 / 70% 70% 0 0;
+  z-index: 0;
+}
 .page-hero-img {
+  position: relative;
+  z-index: 1;
   max-height: 26rem;
+  box-shadow: var(--tbic-shadow-lg);
+}
+.page-hero-mark {
+  position: absolute;
+  z-index: 2;
+  left: -0.5rem;
+  bottom: 1.5rem;
+  width: 5.5rem;
+  height: 5.5rem;
+  padding: 0.6rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: var(--tbic-shadow);
+}
+@media (max-width: 575.98px) {
+  .page-hero-mark {
+    width: 4rem;
+    height: 4rem;
+  }
 }

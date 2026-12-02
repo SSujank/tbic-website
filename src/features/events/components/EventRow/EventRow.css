@@ -23,7 +23,7 @@
   }
 }
 .event-row-title {
-  color: #24675f;
+  color: var(--tbic-heading);
   text-decoration: none;
   font-weight: 800;
 }

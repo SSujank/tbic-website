@@ -119,8 +119,8 @@ export default function DonatePage() {
       <PageHero
         title="Make a Donation"
         lead="Your generosity changes lives. All donations over $2 are tax deductible — choose a one-off gift or become a monthly supporter."
-        image="/images/picnic-games.jpg"
-        imageAlt="Members enjoying games at a TBIC picnic"
+        image="/images/picnic-day.jpg"
+        imageAlt="Members enjoying a sunny Picnic in the Park"
       />
 
       <div className="container py-5">

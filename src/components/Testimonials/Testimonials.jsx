@@ -15,17 +15,21 @@ export default function Testimonials() {
   return (
     <section className="testimonials" aria-roledescription="carousel" aria-label="What workshop participants say">
       <div className="container">
+        <div className="testimonials-head">
+          <span className="eyebrow eyebrow-dark">In their words</span>
+          <h2 className="display-title">What people say about our workshops</h2>
+        </div>
         <div className="testimonial-card">
           <span className="testimonial-mark" aria-hidden="true">
             “
           </span>
           <blockquote className="testimonial-text" aria-live="polite">
             <p>{QUOTES[i]}</p>
-            <footer className="small text-muted">— Service Provider Workshop participant</footer>
+            <footer>— Service Provider Workshop participant</footer>
           </blockquote>
         </div>
         <div className="testimonial-controls">
-          <button type="button" className="btn btn-outline-primary btn-sm" onClick={() => go(i - 1)}>
+          <button type="button" className="testimonial-arrow" onClick={() => go(i - 1)}>
             ‹ <span className="visually-hidden">Previous quote</span>
           </button>
           {QUOTES.map((_, n) => (
@@ -38,7 +42,7 @@ export default function Testimonials() {
               onClick={() => setI(n)}
             />
           ))}
-          <button type="button" className="btn btn-outline-primary btn-sm" onClick={() => go(i + 1)}>
+          <button type="button" className="testimonial-arrow" onClick={() => go(i + 1)}>
             › <span className="visually-hidden">Next quote</span>
           </button>
         </div>

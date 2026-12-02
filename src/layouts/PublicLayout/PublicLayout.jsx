@@ -4,6 +4,7 @@ import SiteHeader from '@/components/SiteHeader/SiteHeader';
 import SiteFooter from '@/components/SiteFooter/SiteFooter';
 import ErrorBoundary from '@/app/ErrorBoundary/ErrorBoundary';
 import { Loading } from '@/components/ui';
+import { useReveal } from '@/lib/useReveal';
 import './PublicLayout.css';
 
 // Every page: top bar, header, page content, footer.
@@ -13,6 +14,7 @@ export default function PublicLayout() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
+  useReveal(pathname);
 
   return (
     <div className="public-layout">

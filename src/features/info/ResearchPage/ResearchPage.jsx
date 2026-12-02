@@ -11,8 +11,8 @@ export default function ResearchPage() {
       <PageHero
         title="Be a part of the research of Brain Injury"
         lead="Your experience can help researchers understand brain injury better — and improve support for everyone who comes after you."
-        image="/images/community-ride.jpg"
-        imageAlt="TBIC members gathered with bikes beside a TBIC banner"
+        image="/images/a-place-for-us.jpg"
+        imageAlt="People talking together around a laptop"
         crumbs={[]}
       />
 

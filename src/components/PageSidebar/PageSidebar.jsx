@@ -12,13 +12,13 @@ export default function PageSidebar() {
 
   return (
     <aside className="page-sidebar" aria-label="Join us and coming events">
-      <section className="page-sidebar-block">
+      <section className="page-sidebar-block page-sidebar-join">
         <h2>Join us</h2>
         <p>
           If you or your family have been directly involved with someone with a brain injury, or your organisation
           would like to be involved in one of our programs, we would love to have you on board!
         </p>
-        <Link to={isLoggedIn ? '/dashboard' : '/register'} className="fw-semibold">
+        <Link to={isLoggedIn ? '/dashboard' : '/register'} className="btn btn-light-pill">
           {isLoggedIn ? 'Go to my dashboard' : 'Join the community'}
         </Link>
       </section>

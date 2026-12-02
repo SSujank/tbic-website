@@ -84,3 +84,114 @@ a {
   max-width: 100%;
   position: relative; /* keeps screen-reader-only text inside the scroll area */
 }
+
+/* ======================================================================
+   Premium layer: typography, buttons, cards, motion
+   ====================================================================== */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+h1,
+h2,
+h3,
+.h1,
+.h2,
+.h3 {
+  letter-spacing: -0.02em;
+}
+.display-title {
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+/* Buttons: soft depth, gentle lift on hover */
+.btn {
+  transition:
+    transform 0.2s var(--tbic-ease),
+    box-shadow 0.2s var(--tbic-ease),
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+.btn-primary,
+.btn-secondary {
+  box-shadow: 0 8px 20px -10px rgba(20, 40, 90, 0.55);
+}
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-light-pill:hover,
+.btn-glass:hover {
+  transform: translateY(-2px);
+}
+.btn-primary:hover {
+  background-color: #1d5a54;
+  border-color: #1d5a54;
+}
+.btn-lg {
+  padding: 0.85rem 1.75rem;
+}
+/* Arrow that slides on hover */
+.btn-arrow::after {
+  content: '→';
+  display: inline-block;
+  margin-left: 0.5rem;
+  transition: transform 0.2s var(--tbic-ease);
+}
+.btn-arrow:hover::after {
+  transform: translateX(4px);
+}
+/* Frosted button for use on photos */
+.btn-glass {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(8px);
+}
+.btn-glass:hover,
+.btn-glass:focus {
+  color: var(--tbic-navy);
+  background: #fff;
+}
+
+/* Cards: borderless with a soft shadow */
+.card {
+  box-shadow: var(--tbic-shadow-sm);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+}
+.card-hover {
+  transition:
+    transform 0.3s var(--tbic-ease),
+    box-shadow 0.3s var(--tbic-ease);
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--tbic-shadow);
+}
+.card-hover img {
+  transition: transform 0.6s var(--tbic-ease);
+}
+.card-hover:hover img {
+  transform: scale(1.04);
+}
+
+/* Scroll reveal: content fades up as it scrolls into view (only after JS is ready) */
+html.js-reveal [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.8s var(--tbic-ease),
+    transform 0.8s var(--tbic-ease);
+}
+html.js-reveal [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js-reveal [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}

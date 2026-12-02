@@ -2,14 +2,25 @@
 
 /* Pill label above headings */
 .eyebrow {
-  display: inline-block;
-  background: var(--tbic-sand);
-  color: var(--tbic-green);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--tbic-aqua);
+  color: var(--tbic-heading);
   font-weight: 700;
-  font-size: 0.85rem;
-  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.4rem 0.9rem;
   border-radius: 50rem;
-  margin-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+.eyebrow::before {
+  content: '';
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
 }
 .eyebrow-dark {
   background: rgba(255, 255, 255, 0.14);
@@ -260,4 +271,43 @@
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-radius: var(--tbic-radius-lg) var(--tbic-radius-lg) 0 0;
+}
+
+/* ---------- Section headings ---------- */
+.section {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+}
+.section-head {
+  max-width: 44rem;
+  margin-bottom: 3rem;
+}
+.section-head.text-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+.section-title {
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: var(--tbic-ink);
+}
+.section-title em {
+  font-style: normal;
+  color: var(--tbic-heading);
+}
+.section-lead {
+  font-size: 1.2rem;
+  color: var(--tbic-muted);
+}
+.section-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 2.5rem;
+}
+.section-head-row .section-head {
+  margin-bottom: 0;
 }

@@ -17,8 +17,8 @@ export default function WorkshopsPage() {
       <PageHero
         title="Workshops"
         lead="Brain Injury – Validation and Language: helping health care providers and families better understand people living with brain injury."
-        image="/images/expo-stand.jpg"
-        imageAlt="TBIC volunteers at their information stand"
+        image="/images/workshop-session.jpg"
+        imageAlt="A presenter leading a workshop with sticky notes on the wall"
       />
 
       <div className="container pb-5">

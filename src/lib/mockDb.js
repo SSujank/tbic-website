@@ -36,7 +36,7 @@ const SEED = {
 };
 const PREFIX = 'tbic_db_';
 // Bump this when the sample data changes, so browsers drop their old saved copy.
-const DATA_VERSION = '3';
+const DATA_VERSION = '5';
 try {
   if (localStorage.getItem(PREFIX + 'version') !== DATA_VERSION) {
     Object.keys(localStorage)

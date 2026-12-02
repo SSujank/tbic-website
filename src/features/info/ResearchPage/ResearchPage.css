@@ -5,7 +5,7 @@
 .research-body h2 {
   font-size: 1.9rem;
   font-weight: 800;
-  color: #24675f;
+  color: var(--tbic-heading);
 }
 .research-steps {
   display: grid;

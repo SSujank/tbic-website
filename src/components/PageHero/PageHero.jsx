@@ -21,13 +21,16 @@ export default function PageHero({ title, lead, image, imageAlt = '', crumbs = [
               </ol>
             </nav>
             {eyebrow && <span className="eyebrow">{eyebrow}</span>}
-            <h1 className="page-hero-title">{title}</h1>
+            <h1 className="page-hero-title display-title">{title}</h1>
             {lead && <p className="page-hero-lead">{lead}</p>}
             {children}
           </div>
           {image && (
             <div className="col-lg-6">
-              <img className="img-dome page-hero-img" src={image} alt={imageAlt} />
+              <div className="page-hero-media">
+                <img className="img-dome page-hero-img" src={image} alt={imageAlt} />
+                <img className="page-hero-mark" src="/images/brain-mark.png" alt="" aria-hidden="true" />
+              </div>
             </div>
           )}
         </div>

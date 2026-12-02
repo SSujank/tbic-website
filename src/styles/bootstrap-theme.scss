@@ -1,7 +1,7 @@
 // Bootstrap theme: TBIC colours, fonts and sizes fed into Bootstrap.
 // The same colours are shared with every .css file as CSS variables (see :root below).
 // Accessibility (WCAG 2.1 AA): every text/background pair below is at least 4.5:1,
-// text uses the device's own system font, and the base size is 18px.
+// text uses Roboto (a very legible font, as on the current TBIC site) and the base size is 18px.
 
 $tbic-navy: #283890; // "brain" in the logo
 $tbic-teal-bright: #00a19a; // "the … injury" in the logo (decoration only: too light for small text)
@@ -30,8 +30,10 @@ $border-color: #d5e6e4;
 $min-contrast-ratio: 4.5;
 $code-color: #8a1c4d; // darker than Bootstrap's pink, for 4.5:1 contrast
 
-// System fonts only: nothing to download, and people see the font their device already uses.
+// Roboto, the same font as the current TBIC website. It is self-hosted (bundled with the site),
+// so nothing loads from Google, and falls back to the device's system font while loading.
 $font-family-sans-serif:
+  Roboto,
   system-ui,
   -apple-system,
   'Segoe UI',
@@ -42,22 +44,23 @@ $font-family-sans-serif:
 $font-size-base: 1.125rem; // 18px
 $line-height-base: 1.6;
 $headings-font-weight: 700;
-$headings-color: #24675f;
+$headings-color: #00675f; // the live site's teal, deepened slightly for contrast
 $headings-line-height: 1.25;
 
 $border-radius: 1rem;
-$border-radius-lg: 1.75rem;
+$border-radius-lg: 1.5rem;
 $border-radius-sm: 0.5rem;
 $btn-border-radius: 50rem;
 $btn-border-radius-lg: 50rem;
 $btn-border-radius-sm: 50rem;
 $btn-padding-y: 0.6rem;
 $btn-padding-x: 1.35rem;
-$btn-font-weight: 600;
+$btn-font-weight: 500;
 $input-padding-y: 0.65rem;
 $input-border-color: #b9cfcc;
 $input-focus-border-color: $tbic-teal;
 $card-border-color: $border-color;
+$card-border-width: 0;
 $focus-ring-color: rgba($tbic-teal-bright, 0.5);
 
 @import 'bootstrap/scss/bootstrap';
@@ -76,6 +79,12 @@ $focus-ring-color: rgba($tbic-teal-bright, 0.5);
   --tbic-radius-lg: #{$border-radius-lg};
   /* Brand gradient: logo navy → logo teal (white text passes AA across the whole gradient) */
   --tbic-gradient: linear-gradient(120deg, #283890 0%, #1d5a86 55%, #00756d 100%);
+  --tbic-heading: #00675f;
+  --tbic-night: #121c4d; /* footer */
+  --tbic-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05), 0 2px 8px -2px rgba(16, 24, 40, 0.08);
+  --tbic-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 16px 40px -16px rgba(16, 24, 40, 0.18);
+  --tbic-shadow-lg: 0 30px 60px -20px rgba(20, 40, 90, 0.35);
+  --tbic-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --tbic-gradient-soft: linear-gradient(135deg, #eef6ff 0%, #e4f2f1 100%);
 
   /* Older names, kept so every file still works */
