@@ -1,0 +1,22 @@
+/* ConversationPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* Scrolling message history */
+.conversation-thread {
+  max-height: 28rem;
+  overflow-y: auto;
+}
+
+/* Speech bubbles: yours on the right in green, theirs on the left in white */
+.message-bubble {
+  max-width: 34rem;
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+}
+.message-bubble.mine {
+  background: var(--tbic-green);
+  color: #fff;
+  margin-left: auto;
+}
+.message-bubble.theirs {
+  background: #fff;
+  border: 1px solid var(--tbic-border);
+}

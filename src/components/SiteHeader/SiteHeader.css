@@ -1,0 +1,141 @@
+/* ---------- Skip link (appears when you press Tab) ---------- */
+.skip-link {
+  position: absolute;
+  margin: 0.5rem;
+  z-index: 2000;
+}
+
+/* ---------- Top bar ---------- */
+.site-topbar {
+  background: var(--tbic-deep);
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 0.25rem 0;
+}
+.site-topbar a {
+  color: #fff;
+  text-decoration: none;
+}
+.site-topbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+.site-topbar-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ---------- Main header ---------- */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--tbic-border);
+}
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+@media (min-width: 768px) {
+  .site-header-inner {
+    gap: 1rem;
+  }
+}
+
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: auto;
+  color: var(--tbic-deep);
+  font-weight: 800;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+.site-brand:hover {
+  color: var(--tbic-deep);
+}
+@media (min-width: 1400px) {
+  .site-brand {
+    margin-right: 0.5rem;
+  }
+}
+/* Very small phones: drop the logo so the name fits */
+@media (max-width: 374px) {
+  .site-brand {
+    font-size: 1rem;
+  }
+  .site-brand .tbic-logo {
+    display: none;
+  }
+}
+
+.site-nav {
+  flex-grow: 1;
+  justify-content: center;
+}
+.site-header .nav-link {
+  color: var(--tbic-ink);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.38rem;
+  border-bottom: 3px solid transparent;
+  white-space: nowrap;
+}
+.site-header .nav-link:hover {
+  color: var(--tbic-green);
+}
+.site-header .nav-link.active {
+  color: var(--tbic-green);
+  border-bottom-color: var(--tbic-gold);
+}
+
+.site-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+@media (min-width: 576px) {
+  .site-header-actions {
+    gap: 0.5rem;
+  }
+}
+
+/* Mobile / tablet menu */
+.mobile-nav {
+  background: #fff;
+  border-top: 1px solid var(--tbic-border);
+}
+.mobile-nav .nav-link {
+  font-size: 1.25rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* ---------- Pop-up menus (notifications, account) ---------- */
+.header-popover {
+  position: relative;
+}
+.header-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.5rem);
+  min-width: 17rem;
+  z-index: 1050;
+  padding: 0.5rem;
+  background: #fff;
+  border: 1px solid var(--tbic-border);
+  border-radius: var(--tbic-radius);
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.12);
+}
+.header-menu-title {
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--tbic-border);
+}

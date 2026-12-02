@@ -1,0 +1,21 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--tbic-sand);
+  border: 2px solid var(--tbic-green);
+  color: var(--tbic-deep);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.avatar-md {
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 0.95rem;
+}
+.avatar-lg {
+  width: 4rem;
+  height: 4rem;
+  font-size: 1.3rem;
+}

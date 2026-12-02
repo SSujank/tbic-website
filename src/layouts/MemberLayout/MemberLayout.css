@@ -1,0 +1,17 @@
+/* Row of pill tabs above every member page */
+.member-nav {
+  margin-bottom: 1.5rem;
+}
+.member-nav .nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.member-nav .nav-link {
+  border: 1px solid var(--tbic-border);
+  border-radius: 50rem;
+  background: #fff;
+}
+.member-nav .nav-link.active {
+  border-color: var(--tbic-green);
+}

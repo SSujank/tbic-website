@@ -1,0 +1,31 @@
+/* Dark green sidebar menu */
+.admin-sidebar {
+  background: var(--tbic-deep);
+  height: 100%;
+  padding: 1rem 0;
+}
+.admin-sidebar .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+  border-left: 4px solid transparent;
+  border-radius: 0;
+  padding: 0.75rem 1.25rem;
+}
+.admin-sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+}
+.admin-sidebar .nav-link.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-left-color: var(--tbic-gold);
+}
+
+/* Page area beside the sidebar */
+.admin-main {
+  background: var(--tbic-sand);
+  min-width: 0;
+}

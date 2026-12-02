@@ -1,0 +1,189 @@
+/* Small reusable classes shared by many pages. */
+
+/* Pill label above headings */
+.eyebrow {
+  display: inline-block;
+  background: var(--tbic-sand);
+  color: var(--tbic-green);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 50rem;
+  margin-bottom: 0.75rem;
+}
+.eyebrow-dark {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+/* Dark green page banner */
+.hero {
+  background: linear-gradient(120deg, var(--tbic-deep) 0%, #1a6457 100%);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.hero h1,
+.hero h2 {
+  color: #fff;
+}
+.hero .lead {
+  color: rgba(255, 255, 255, 0.92);
+}
+.hero-circle {
+  position: absolute;
+  width: 22rem;
+  height: 22rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+  top: -6rem;
+  right: -5rem;
+  pointer-events: none;
+}
+
+/* Dark green box with white text */
+.panel-dark {
+  background: linear-gradient(135deg, var(--tbic-deep), #19584d);
+  color: #fff;
+  border-radius: var(--tbic-radius-lg);
+}
+.panel-dark h2,
+.panel-dark h3 {
+  color: #fff;
+}
+.panel-dark a:not(.btn) {
+  color: #fff;
+}
+.panel-glass {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--tbic-radius-lg);
+}
+
+.section-sand {
+  background: var(--tbic-sand);
+}
+
+/* Grey box where a real photo will go */
+.photo-placeholder {
+  background: #efe6d8;
+  border: 1px solid var(--tbic-border);
+  border-radius: var(--tbic-radius-lg);
+  min-height: 16rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--tbic-green);
+  font-weight: 600;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+/* List with gold ticks */
+.check-list {
+  list-style: none;
+  padding-left: 0;
+}
+.check-list li {
+  position: relative;
+  padding-left: 1.9rem;
+  margin-bottom: 0.8rem;
+}
+.check-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--tbic-gold);
+  font-weight: 800;
+}
+
+/* Row of pill-shaped filter buttons */
+.pill-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.pill-tabs .btn {
+  border-radius: 50rem;
+}
+
+.card-hover {
+  transition:
+    box-shadow 0.15s ease,
+    transform 0.15s ease;
+}
+.card-hover:hover {
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+}
+
+/* Big number card */
+.stat-card .value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--tbic-deep);
+}
+
+/* Small unread dot */
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  margin-top: 0.5rem;
+  border-radius: 50%;
+  background: var(--tbic-gold);
+  flex-shrink: 0;
+}
+
+/* Readable widths */
+.mw-28 {
+  max-width: 28rem;
+}
+.mw-34 {
+  max-width: 34rem;
+}
+.mw-38 {
+  max-width: 38rem;
+}
+.mw-40 {
+  max-width: 40rem;
+}
+.mw-42 {
+  max-width: 42rem;
+}
+.mw-44 {
+  max-width: 44rem;
+}
+.mw-46 {
+  max-width: 46rem;
+}
+.mw-48 {
+  max-width: 48rem;
+}
+.mw-52 {
+  max-width: 52rem;
+}
+.mw-62 {
+  max-width: 62rem;
+}
+
+.text-pre-line {
+  white-space: pre-line;
+}
+/* Link-style button that sits inline with text */
+.btn-inline {
+  min-height: 0;
+  padding: 0;
+  vertical-align: baseline;
+}
+.min-h-0 {
+  min-height: 0;
+}
+
+/* Comfortable reading width for long text pages */
+.article-body {
+  max-width: 42rem;
+  font-size: 1.15rem;
+}
+.article-body h2 {
+  font-size: 1.4rem;
+  margin-top: 1.75rem;
+}

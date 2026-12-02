@@ -1,0 +1,39 @@
+.status-badge {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.25rem 0.7rem;
+  border-radius: 50rem;
+  white-space: nowrap;
+}
+/* Good / done */
+.status-badge.registered,
+.status-badge.active,
+.status-badge.published,
+.status-badge.paid,
+.status-badge.replied {
+  background: #dff1e6;
+  color: #14532d;
+}
+/* Waiting / needs attention */
+.status-badge.waitlisted,
+.status-badge.pending,
+.status-badge.draft,
+.status-badge.new,
+.status-badge.flagged {
+  background: #fdecd2;
+  color: #7a3e00;
+}
+/* Finished / neutral */
+.status-badge.past,
+.status-badge.finished,
+.status-badge.hidden {
+  background: #ebe6de;
+  color: #3d4744;
+}
+/* Stopped */
+.status-badge.cancelled,
+.status-badge.suspended {
+  background: #fbe0de;
+  color: #8a1c13;
+}

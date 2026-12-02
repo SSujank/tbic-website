@@ -1,0 +1,15 @@
+/* LoginPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* "Log in / Register" tabs */
+.auth-tab {
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  color: var(--tbic-muted);
+}
+.auth-tab.active {
+  color: var(--tbic-green);
+  border-bottom-color: var(--tbic-gold);
+}

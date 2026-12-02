@@ -1,0 +1,20 @@
+.date-block {
+  display: inline-block;
+  background: var(--tbic-deep);
+  color: #fff;
+  border-radius: 0.6rem;
+  text-align: center;
+  min-width: 3.6rem;
+  padding: 0.35rem 0.5rem;
+  line-height: 1.1;
+}
+.date-block-month {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.date-block-day {
+  font-size: 1.5rem;
+  font-weight: 800;
+}

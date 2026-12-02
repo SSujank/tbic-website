@@ -1,0 +1,6 @@
+/* HomePage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* Taller banner on the home page */
+.page-home .hero {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}

@@ -1,0 +1,12 @@
+/* The dark "Registering" box that opens under an event */
+.register-panel {
+  padding: 1.5rem;
+}
+.register-panel .form-control[readonly] {
+  background: rgba(255, 255, 255, 0.9);
+}
+.register-panel-result {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}

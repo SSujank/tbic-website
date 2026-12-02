@@ -1,0 +1,18 @@
+.text-size-control {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.size-btn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 0.4rem;
+  min-width: 2.2rem;
+  line-height: 1.4;
+}
+.size-btn[aria-pressed='true'] {
+  background: var(--tbic-gold);
+  color: var(--tbic-deep);
+  border-color: var(--tbic-gold);
+}

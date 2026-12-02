@@ -1,0 +1,7 @@
+/* AdminEventsPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+.page-admin-events .places-cell {
+  min-width: 9rem;
+}
+.page-admin-events .progress-thin {
+  height: 6px;
+}

@@ -1,0 +1,29 @@
+/* When printing (receipts, attendee lists, articles): just the content, no menus or buttons. */
+@media print {
+  .site-topbar,
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .member-nav,
+  .admin-sidebar,
+  .page-header-actions,
+  .btn {
+    display: none !important;
+  }
+  body,
+  .admin-main,
+  .section-sand {
+    background: #fff !important;
+  }
+  .card {
+    border: 1px solid #999 !important;
+    break-inside: avoid;
+  }
+  a {
+    color: #000 !important;
+    text-decoration: underline;
+  }
+  .container {
+    max-width: 100% !important;
+  }
+}

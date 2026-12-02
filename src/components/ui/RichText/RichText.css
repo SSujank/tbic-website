@@ -1,0 +1,9 @@
+/* Comfortable reading width and size for articles */
+.rich-text {
+  max-width: 42rem;
+  font-size: 1.15rem;
+}
+.rich-text h2 {
+  font-size: 1.4rem;
+  margin-top: 1.75rem;
+}

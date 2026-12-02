@@ -1,0 +1,4 @@
+/* AdminUsersPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+.page-admin-users .role-select {
+  min-width: 9rem;
+}

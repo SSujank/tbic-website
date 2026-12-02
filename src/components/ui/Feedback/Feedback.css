@@ -1,0 +1,27 @@
+.feedback-loading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 0;
+}
+
+.feedback-error {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.feedback-empty {
+  text-align: center;
+  background: #fff;
+  border: 1px solid var(--tbic-border);
+  border-radius: var(--tbic-radius-lg);
+  padding: 1.5rem;
+}
+@media (min-width: 768px) {
+  .feedback-empty {
+    padding: 3rem;
+  }
+}

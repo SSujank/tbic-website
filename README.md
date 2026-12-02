@@ -57,19 +57,24 @@ Events have **waitlists**: when an event is full people join the waitlist, and t
 
 ## Project structure
 
+Organised by feature, with every page and component in its own folder as a `.jsx` file (HTML + JavaScript)
+plus a `.css` file. See **[docs/STRUCTURE.md](docs/STRUCTURE.md)** for the full map and the rules for adding pages.
+
 ```
 src/
-  pages/public   pages/member   pages/admin   ← one file per page
-  components/    header, footer, shared UI (ui.jsx), event panel, icons
-  layouts/       public, member, admin console
-  services/      one file per feature — the ONLY place that will change when the backend arrives
-  mocks/         sample data (JSON). Dates are relative to today so events never go out of date
-  styles/theme.scss  TBIC colours and design system
+  app/          routes, role protection, error screen
+  styles/       Bootstrap theme, base, utilities, print
+  layouts/      public, member, admin frames
+  components/   header, footer, logo, avatar, icons, shared ui
+  features/     home, info, auth, events, donations, content, contact,
+                messages, community, dashboard, search, notifications, admin
+  lib/          sample database, data loading, formatting, CSV
+  mocks/        sample data
 ```
 
 ### Connecting the backend (Trimester 2)
 
-Each function in `src/services/*Service.js` matches one REST endpoint from the design report
+Each function in the feature services (`src/features/*/*Service.js`) matches one REST endpoint from the design report
 (e.g. `eventsService.register` → `POST /api/v1/events/:id/registrations`). Replace the
 `mockRequest(...)` body with a `fetch()` call; the pages won't need to change. The donation form's card
 fields will be replaced by Stripe's secure card element so card numbers never touch our code.

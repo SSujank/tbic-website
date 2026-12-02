@@ -1,0 +1,41 @@
+.notif-count {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background: var(--tbic-gold);
+  color: var(--tbic-deep);
+  font-size: 0.7rem;
+  font-weight: 800;
+  border-radius: 50rem;
+  min-width: 1.3rem;
+  height: 1.3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.3rem;
+}
+
+.notif-menu {
+  width: 22rem;
+  max-width: 90vw;
+}
+
+.notif-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 22rem;
+  overflow-y: auto;
+}
+
+.notif-item {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: var(--tbic-ink);
+  text-decoration: none;
+}
+.notif-item:hover {
+  background: var(--tbic-sand);
+}

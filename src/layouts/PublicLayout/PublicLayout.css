@@ -1,0 +1,12 @@
+/* Header at the top, footer pushed to the bottom even on short pages */
+.public-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.public-layout-main {
+  flex-grow: 1;
+}
+.public-layout-main:focus {
+  outline: none;
+}

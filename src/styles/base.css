@@ -1,0 +1,70 @@
+/* Site-wide base rules: accessibility, buttons, links and tables. */
+
+/* Text size control (A / A+ / A++ in the top bar) */
+html {
+  font-size: 100%;
+}
+html[data-text-size='large'] {
+  font-size: 112.5%;
+}
+html[data-text-size='larger'] {
+  font-size: 125%;
+}
+
+/* A thick, high-contrast focus ring for keyboard users */
+:focus-visible {
+  outline: 3px solid var(--tbic-gold) !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--tbic-deep) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+a {
+  text-underline-offset: 0.2em;
+}
+
+/* Gold buttons always use dark text for contrast */
+.btn-secondary,
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:active {
+  color: var(--tbic-deep) !important;
+}
+.btn-secondary:hover {
+  background-color: var(--tbic-gold-dark);
+  border-color: var(--tbic-gold-dark);
+}
+.btn {
+  min-height: 44px; /* comfortable touch target */
+}
+
+/* Tables */
+.table > :not(caption) > * > * {
+  padding: 0.85rem 0.75rem;
+}
+.table thead th {
+  background: var(--tbic-sand);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--tbic-muted);
+}
+
+/* Wide tables scroll sideways inside their card on small screens */
+.card,
+.card-body {
+  min-width: 0;
+}
+.table-responsive {
+  max-width: 100%;
+  position: relative; /* keeps screen-reader-only text inside the scroll area */
+}

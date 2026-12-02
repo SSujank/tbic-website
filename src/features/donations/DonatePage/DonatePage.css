@@ -1,0 +1,27 @@
+/* DonatePage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* Amount buttons ($25, $50 …) */
+.page-donate .amount-col {
+  min-width: 5rem;
+}
+.choice-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--tbic-border);
+  border-radius: var(--tbic-radius);
+  background: #fff;
+  color: var(--tbic-deep);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.choice-btn[aria-pressed='true'] {
+  border-color: var(--tbic-gold);
+  background: #fdf0dc;
+  color: #7a3e00;
+}
+
+/* "Where your donation goes" list */
+.page-donate .impact-amount {
+  min-width: 3.5rem;
+  color: var(--tbic-green);
+  font-size: 1.25rem;
+}

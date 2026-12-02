@@ -1,0 +1,22 @@
+/* AdminOverviewPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* Simple bar chart of donations per month */
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6rem;
+  height: 11rem;
+}
+.bar-chart .bar {
+  flex: 1;
+  min-height: 3px;
+  border-radius: 0.4rem 0.4rem 0 0;
+  background: linear-gradient(180deg, #2a8a79, var(--tbic-green));
+}
+.bar-chart .bar.current {
+  background: linear-gradient(180deg, var(--tbic-gold), #ce841e);
+}
+.bar-chart-labels {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
