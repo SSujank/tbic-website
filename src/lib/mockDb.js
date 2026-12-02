@@ -35,6 +35,18 @@ const SEED = {
   contact,
 };
 const PREFIX = 'tbic_db_';
+// Bump this when the sample data changes, so browsers drop their old saved copy.
+const DATA_VERSION = '3';
+try {
+  if (localStorage.getItem(PREFIX + 'version') !== DATA_VERSION) {
+    Object.keys(localStorage)
+      .filter((k) => k.startsWith(PREFIX))
+      .forEach((k) => localStorage.removeItem(k));
+    localStorage.setItem(PREFIX + 'version', DATA_VERSION);
+  }
+} catch {
+  /* storage unavailable */
+}
 
 // Sample data stores dates as "@<days from today>" or "@<days> HH:MM" so it never goes stale.
 function resolveDate(value) {

@@ -12,7 +12,8 @@
     "capacity": 60,
     "cost": 5,
     "status": "published",
-    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers."
+    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers.",
+    "image": "/images/picnic-day.jpg"
   },
   {
     "id": 2,
@@ -27,7 +28,8 @@
     "capacity": 50,
     "cost": 5,
     "status": "published",
-    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers."
+    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers.",
+    "image": "/images/picnic-games.jpg"
   },
   {
     "id": 3,
@@ -42,7 +44,8 @@
     "capacity": 40,
     "cost": 5,
     "status": "published",
-    "description": "Celebrate the end of the year with food, Christmas crafts and good company with fellow members.\n\nJoin us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers."
+    "description": "Celebrate the end of the year with food, Christmas crafts and good company with fellow members.\n\nJoin us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers.",
+    "image": "/images/picnic-lunch.jpg"
   },
   {
     "id": 4,
@@ -57,7 +60,8 @@
     "capacity": 3,
     "cost": 0,
     "status": "published",
-    "description": "An interactive workshop for health care providers, support workers and families. Learn why validation and respectful language matter when communicating with people living with brain injury, and try practical strategies you can use straight away.\n\nThis online taster runs for two hours with a short break."
+    "description": "An interactive workshop for health care providers, support workers and families. Learn why validation and respectful language matter when communicating with people living with brain injury, and try practical strategies you can use straight away.\n\nThis online taster runs for two hours with a short break.",
+    "image": "/images/training-flyer.jpg"
   },
   {
     "id": 5,
@@ -72,7 +76,8 @@
     "capacity": 40,
     "cost": 5,
     "status": "published",
-    "description": "Our newest picnic location, meeting on the second Tuesday of each month.\n\nJoin us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers."
+    "description": "Our newest picnic location, meeting on the second Tuesday of each month.\n\nJoin us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers.",
+    "image": "/images/picnic-day.jpg"
   },
   {
     "id": 6,
@@ -87,7 +92,8 @@
     "capacity": 15,
     "cost": 0,
     "status": "published",
-    "description": "A small, friendly online catch-up for members. Share as much or as little as you like — cameras are optional. A TBIC volunteer hosts each session."
+    "description": "A small, friendly online catch-up for members. Share as much or as little as you like — cameras are optional. A TBIC volunteer hosts each session.",
+    "image": "/images/expo-selfie.jpg"
   },
   {
     "id": 7,
@@ -102,7 +108,8 @@
     "capacity": 50,
     "cost": 5,
     "status": "published",
-    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers."
+    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers.",
+    "image": "/images/picnic-games.jpg"
   },
   {
     "id": 8,
@@ -117,7 +124,8 @@
     "capacity": 20,
     "cost": 0,
     "status": "published",
-    "description": "Our full three-hour \"Brain Injury – Validation and Language\" workshop for service providers and families. Interactive activities let participants experience real-life brain injury challenges. Suitable for groups of up to 20."
+    "description": "Our full three-hour \"Brain Injury – Validation and Language\" workshop for service providers and families. Interactive activities let participants experience real-life brain injury challenges. Suitable for groups of up to 20.",
+    "image": "/images/expo-team.jpg"
   },
   {
     "id": 9,
@@ -132,7 +140,8 @@
     "capacity": 50,
     "cost": 5,
     "status": "published",
-    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers."
+    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers.",
+    "image": "/images/picnic-lunch.jpg"
   },
   {
     "id": 10,
@@ -147,6 +156,7 @@
     "capacity": 50,
     "cost": 5,
     "status": "published",
-    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers."
+    "description": "Join us for a relaxed day of food, games and good company, surrounded by people who understand life with brain injury. Lunch and refreshments are provided, and there are inclusive games for all abilities.\n\nOpen to brain injury survivors aged 18+, plus family, friends, support people and carers. Companion cards are accepted. The event is held in a public space; weather updates will be shared with everyone who registers.",
+    "image": "/images/picnic-day.jpg"
   }
 ]

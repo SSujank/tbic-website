@@ -1,0 +1,39 @@
+.page-hero {
+  padding: 2.5rem 0 3rem;
+  background: #fff;
+}
+
+.page-hero-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: var(--tbic-teal);
+}
+.page-hero-crumbs li + li::before {
+  content: '/';
+  margin-right: 0.5rem;
+  color: var(--tbic-muted);
+}
+.page-hero-crumbs a {
+  color: var(--tbic-ink);
+}
+
+.page-hero-title {
+  font-size: clamp(2.4rem, 5vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #24675f;
+  margin-bottom: 1rem;
+}
+.page-hero-lead {
+  font-size: 1.2rem;
+  max-width: 34rem;
+}
+
+.page-hero-img {
+  max-height: 26rem;
+}

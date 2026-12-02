@@ -1,1 +1,31 @@
-/* GetInvolvedPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* GetInvolvedPage — styles that only this page uses. */
+.gi-body {
+  max-width: none;
+}
+.gi-body h2 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #24675f;
+}
+.gi-form {
+  margin: 2.5rem 0;
+  padding: 2rem;
+  border-radius: var(--tbic-radius-lg);
+  background: var(--tbic-aqua);
+}
+.gi-form h2 {
+  margin-top: 0;
+}
+.gi-way {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid var(--tbic-border);
+  border-radius: var(--tbic-radius);
+  font-size: 1rem;
+}
+.gi-way h3 {
+  margin-top: 0;
+  color: var(--tbic-navy);
+}

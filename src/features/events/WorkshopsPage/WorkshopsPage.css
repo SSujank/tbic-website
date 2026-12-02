@@ -1,1 +1,51 @@
-/* WorkshopsPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* WorkshopsPage — styles that only this page uses. */
+.workshops-body {
+  max-width: none;
+}
+.workshops-body h2 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #24675f;
+}
+
+.workshops-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.workshops-facts > div {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border-radius: var(--tbic-radius);
+  background: var(--tbic-aqua);
+  font-size: 1rem;
+}
+.workshops-facts strong {
+  font-size: 1.2rem;
+  color: var(--tbic-navy);
+}
+
+.workshops-dates {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+.workshops-dates li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--tbic-border);
+  border-radius: var(--tbic-radius);
+  font-size: 1rem;
+}
+
+.workshops-book {
+  margin-top: 2.5rem;
+  padding: 2rem;
+}

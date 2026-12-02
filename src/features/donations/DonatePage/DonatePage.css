@@ -14,7 +14,7 @@
   font-size: 1.15rem;
 }
 .choice-btn[aria-pressed='true'] {
-  border-color: var(--tbic-gold);
+  border-color: var(--tbic-teal-bright);
   background: #fdf0dc;
   color: #7a3e00;
 }

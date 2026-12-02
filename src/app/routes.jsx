@@ -34,6 +34,7 @@ const ForgotPasswordPage = lazy(
   () => import('@/features/auth/ForgotPasswordPage/ForgotPasswordPage'),
 );
 const SearchPage = lazy(() => import('@/features/search/SearchPage/SearchPage'));
+const ResearchPage = lazy(() => import('@/features/info/ResearchPage/ResearchPage'));
 const PrivacyPage = lazy(() => import('@/features/info/PrivacyPage/PrivacyPage'));
 const NotFoundPage = lazy(() => import('@/features/info/NotFoundPage/NotFoundPage'));
 const DashboardPage = lazy(() => import('@/features/dashboard/DashboardPage/DashboardPage'));
@@ -112,6 +113,7 @@ export default function AppRoutes() {
           <Route path="/register" element={<LoginPage key="register" initialTab="register" />} />
           <Route path="/forgot-password" element={<ForgotPasswordPage />} />
           <Route path="/search" element={<SearchPage />} />
+          <Route path="/research" element={<ResearchPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
 
           {/* Members (and admins) */}

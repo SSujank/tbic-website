@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { useAuth } from '@/features/auth/AuthContext';
 import { contentService } from '@/features/content/contentService';
 import { useAsync } from '@/lib/useAsync';
-import { ErrorAlert, Loading, PageHeader, useTitle } from '@/components/ui';
+import { ErrorAlert, Loading, useTitle } from '@/components/ui';
 import SaveButton from '@/features/content/resources/SaveButton/SaveButton';
+import PageHero from '@/components/PageHero/PageHero';
 import './ResourcesPage.css';
 
 export default function ResourcesPage() {
@@ -26,12 +27,14 @@ export default function ResourcesPage() {
   );
 
   return (
-    <div className="page-resources container py-5">
-      <PageHeader
-        eyebrow="Resource library"
-        title="Helpful guides and articles"
-        subtitle="Practical information for people living with brain injury, carers and service providers."
+    <div className="page-resources">
+      <PageHero
+        title="Resources"
+        lead="Practical guides and articles for people living with brain injury, carers and service providers."
+        image="/images/fast-stroke-signs.jpg"
+        imageAlt="Learn the F.A.S.T. signs of stroke poster"
       />
+      <div className="container pb-5">
       <div className="row g-2 mb-4">
         <div className="col-md-6">
           <label htmlFor="res-search" className="visually-hidden">
@@ -111,6 +114,7 @@ export default function ResourcesPage() {
             </article>
           </div>
         ))}
+      </div>
       </div>
     </div>
   );

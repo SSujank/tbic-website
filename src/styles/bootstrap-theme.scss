@@ -3,30 +3,30 @@
 // Accessibility (WCAG 2.1 AA): every text/background pair below is at least 4.5:1,
 // text uses the device's own system font, and the base size is 18px.
 
-$tbic-deep: #133a35; // top bar, footer, dark panels
-$tbic-green: #1b6b5d; // primary actions, links
-$tbic-gold: #e39d3c; // donate / main call-to-action (always with dark text)
-$tbic-cream: #fffdf8; // page background
-$tbic-sand: #f5efe6; // soft section background
-$tbic-ink: #1c2b28; // body text
-$tbic-muted: #4a5955; // secondary text (7:1 on cream)
+$tbic-navy: #283890; // "brain" in the logo
+$tbic-teal-bright: #00a19a; // "the … injury" in the logo (decoration only: too light for small text)
+$tbic-teal: #256d66; // buttons, links and headings (6:1 on white, 5.3:1 on aqua)
+$tbic-deep: #1f2b70; // dark navy: top bar, dark panels
+$tbic-aqua: #e4f2f1; // soft section background, like the current TBIC site
+$tbic-ink: #1c2b33; // body text
+$tbic-muted: #4a5960; // secondary text
 
-$primary: $tbic-green;
-$secondary: $tbic-gold;
+$primary: $tbic-teal;
+$secondary: $tbic-navy;
 $dark: $tbic-deep;
-$light: $tbic-sand;
+$light: $tbic-aqua;
 $success: #1e7a46;
 $danger: #b42318;
 $warning: #f4c25f;
 $info: #1d5f8a;
 
-$body-bg: $tbic-cream;
+$body-bg: #ffffff;
 $body-color: $tbic-ink;
 $secondary-color: $tbic-muted;
 $text-muted: $tbic-muted;
-$link-color: $tbic-green;
-$link-hover-color: $tbic-deep;
-$border-color: #e4dccf;
+$link-color: $tbic-teal;
+$link-hover-color: $tbic-navy;
+$border-color: #d5e6e4;
 $min-contrast-ratio: 4.5;
 $code-color: #8a1c4d; // darker than Bootstrap's pink, for 4.5:1 contrast
 
@@ -42,11 +42,11 @@ $font-family-sans-serif:
 $font-size-base: 1.125rem; // 18px
 $line-height-base: 1.6;
 $headings-font-weight: 700;
-$headings-color: $tbic-deep;
+$headings-color: #24675f;
 $headings-line-height: 1.25;
 
-$border-radius: 0.75rem;
-$border-radius-lg: 1rem;
+$border-radius: 1rem;
+$border-radius-lg: 1.75rem;
 $border-radius-sm: 0.5rem;
 $btn-border-radius: 50rem;
 $btn-border-radius-lg: 50rem;
@@ -55,24 +55,32 @@ $btn-padding-y: 0.6rem;
 $btn-padding-x: 1.35rem;
 $btn-font-weight: 600;
 $input-padding-y: 0.65rem;
-$input-border-color: #cfc5b5;
-$input-focus-border-color: $tbic-green;
+$input-border-color: #b9cfcc;
+$input-focus-border-color: $tbic-teal;
 $card-border-color: $border-color;
-$focus-ring-color: rgba($tbic-gold, 0.6);
+$focus-ring-color: rgba($tbic-teal-bright, 0.5);
 
 @import 'bootstrap/scss/bootstrap';
 
 // Make the TBIC colours available to plain .css files, e.g. color: var(--tbic-green)
 :root {
+  --tbic-navy: #{$tbic-navy};
+  --tbic-teal: #{$tbic-teal};
+  --tbic-teal-bright: #{$tbic-teal-bright};
   --tbic-deep: #{$tbic-deep};
-  --tbic-green: #{$tbic-green};
-  --tbic-gold: #{$tbic-gold};
-  --tbic-gold-dark: #df9021;
-  --tbic-cream: #{$tbic-cream};
-  --tbic-sand: #{$tbic-sand};
+  --tbic-aqua: #{$tbic-aqua};
   --tbic-ink: #{$tbic-ink};
   --tbic-muted: #{$tbic-muted};
   --tbic-border: #{$border-color};
   --tbic-radius: #{$border-radius};
   --tbic-radius-lg: #{$border-radius-lg};
+  /* Brand gradient: logo navy → logo teal (white text passes AA across the whole gradient) */
+  --tbic-gradient: linear-gradient(120deg, #283890 0%, #1d5a86 55%, #00756d 100%);
+  --tbic-gradient-soft: linear-gradient(135deg, #eef6ff 0%, #e4f2f1 100%);
+
+  /* Older names, kept so every file still works */
+  --tbic-green: var(--tbic-teal);
+  --tbic-sand: var(--tbic-aqua);
+  --tbic-cream: #ffffff;
+  --tbic-accent: var(--tbic-teal-bright);
 }

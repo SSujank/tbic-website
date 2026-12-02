@@ -8,3 +8,25 @@
   line-height: 1;
   color: var(--tbic-deep);
 }
+
+.event-row-img {
+  width: 7.5rem;
+  height: 5.5rem;
+  object-fit: cover;
+  border-radius: 0.9rem;
+  flex-shrink: 0;
+}
+@media (max-width: 575.98px) {
+  .event-row-img {
+    width: 100%;
+    height: 9rem;
+  }
+}
+.event-row-title {
+  color: #24675f;
+  text-decoration: none;
+  font-weight: 800;
+}
+.event-row-title:hover {
+  text-decoration: underline;
+}

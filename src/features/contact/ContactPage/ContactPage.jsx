@@ -1,19 +1,22 @@
 import { useSearchParams } from 'react-router-dom';
 import ContactForm from '@/features/contact/ContactForm/ContactForm';
 import Icon from '@/components/Icon/Icon';
-import { PageHeader, useTitle } from '@/components/ui';
+import { useTitle } from '@/components/ui';
+import PageHero from '@/components/PageHero/PageHero';
 import './ContactPage.css';
 
 export default function ContactPage() {
   useTitle('Contact us');
   const [params] = useSearchParams();
   return (
-    <div className="page-contact container py-5">
-      <PageHeader
-        eyebrow="Contact"
-        title="Get in touch"
-        subtitle="We're a small team — we reply to every message within 2 business days."
+    <div className="page-contact">
+      <PageHero
+        title="Contact Us"
+        lead="We're a small team — we reply to every message within 2 business days."
+        image="/images/staff-welcome.jpg"
+        imageAlt="A smiling TBIC team member"
       />
+      <div className="container pb-5">
       <div className="row g-4 g-lg-5">
         <div className="col-lg-7">
           <div className="card p-4">
@@ -42,6 +45,7 @@ export default function ContactPage() {
             If you or someone else is in danger or needs urgent medical help, call 000.
           </p>
         </div>
+      </div>
       </div>
     </div>
   );

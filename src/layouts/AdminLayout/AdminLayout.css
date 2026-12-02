@@ -21,7 +21,7 @@
 .admin-sidebar .nav-link.active {
   background: rgba(255, 255, 255, 0.1);
   color: #fff;
-  border-left-color: var(--tbic-gold);
+  border-left-color: var(--tbic-teal-bright);
 }
 
 /* Page area beside the sidebar */

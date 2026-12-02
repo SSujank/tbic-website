@@ -1,115 +1,103 @@
 import { Link } from 'react-router-dom';
+import { useState } from 'react';
 import { useTitle } from '@/components/ui';
+import PageHero from '@/components/PageHero/PageHero';
+import PageSidebar from '@/components/PageSidebar/PageSidebar';
 import './AboutPage.css';
 
+const GALLERY = [
+  { src: '/images/picnic-lunch.jpg', alt: 'Members sharing lunch at a Picnic in the Park' },
+  { src: '/images/expo-selfie.jpg', alt: 'TBIC volunteers having fun at an expo' },
+  { src: '/images/community-ride.jpg', alt: 'Members on a community bike ride beside a TBIC banner' },
+  { src: '/images/half-marathon.jpg', alt: 'A TBIC supporter holding his "Never give up" half-marathon bib' },
+];
+
 const VALUES = [
-  {
-    title: 'Respect',
-    text: 'We treat every person with dignity and help them live with confidence and self-worth.',
-  },
-  {
-    title: 'Empathy',
-    text: 'We listen, support and advocate with care, because every story matters.',
-  },
-  {
-    title: 'Possibility',
-    text: 'We focus on what is possible, and celebrate progress and resilience.',
-  },
-  {
-    title: 'Integrity',
-    text: 'We act with transparency and accountability, guided by the voices of our community.',
-  },
+  { title: 'Respect', text: 'Everyone is treated with dignity and supported to live with confidence.' },
+  { title: 'Empathy', text: 'We listen, support and advocate with care, because every story matters.' },
+  { title: 'Connection', text: 'Nobody should feel alone — we bring people, families and services together.' },
+  { title: 'Integrity', text: 'We are transparent, accountable and guided by the voices of our community.' },
 ];
 
 export default function AboutPage() {
   useTitle('About us');
+  const [photo, setPhoto] = useState(0);
+
   return (
     <div className="page-about">
-      <section className="hero py-5">
-        <div className="hero-circle" />
-        <div className="container py-lg-4 position-relative">
-          <span className="eyebrow eyebrow-dark">About us</span>
-          <h1 className="display-6 fw-bold">The Brain Injury Community Inc.</h1>
-          <p className="lead mw-46">
-            Founded in 2021, we are a not-for-profit charity providing support for people impacted
-            by brain injury and disability — and the families, carers and professionals around them.
-          </p>
-        </div>
-      </section>
+      <PageHero title="About" image="/images/staff-welcome.jpg" imageAlt="A smiling TBIC team member in a TBIC shirt" />
 
-      <section className="py-5">
-        <div className="container">
-          <div className="row g-4 g-lg-5">
-            <div className="col-lg-7">
-              <h2>Who we are</h2>
-              <p className="fs-5">
-                We promote quality of life, self-determination and choice through information,
-                specialist support, networking and events — and by connecting brain injury survivors
-                with each other and with service providers in their local area.
-              </p>
-              <p>
-                TBIC was founded by a brain injury survivor who listened to what other people were
-                asking for: a place to be understood, to make friends, and to find the right support
-                after leaving hospital. That lived experience still guides everything we do.
-              </p>
-              <h2 className="mt-5">Our mission: Reach, Connect, Support</h2>
-              <p>
-                We connect communities, offer support services, run networking events, and link
-                brain injury survivors and those affected by brain injury with service providers.
-              </p>
-              <h2 className="mt-5">Our vision</h2>
-              <p>
-                To raise awareness and drive positive change for our community and wider society
-                through education.
-              </p>
-            </div>
-            <div className="col-lg-5">
-              <div className="card p-4 section-sand border-0">
-                <h2 className="h4">Who we support</h2>
-                <ul className="check-list mb-0">
-                  <li>People living with an acquired or traumatic brain injury</li>
-                  <li>Family members, partners and carers</li>
-                  <li>Support workers and health professionals</li>
-                  <li>Organisations wanting to improve their services</li>
-                </ul>
+      <div className="container pb-5">
+        <div className="row g-4 g-lg-5">
+          <div className="col-lg-8 article-body about-body">
+            <h2>The Brain Injury Community Inc.</h2>
+            <p>
+              Founded in 2021, The Brain Injury Community Inc. is a not-for-profit charity that provides a range of
+              support services for people who have been impacted by brain injury and disability. We promote quality of
+              life, self-determination and choice through information, specialist support, networking and events — and
+              by connecting brain injury survivors with each other and with service providers in their local area.
+            </p>
+
+            <h2>Our Mission, Vision and Values</h2>
+            <p>
+              When Angela Kalantzis founded The Brain Injury Community Inc. in 2021, her mission was to make a genuine
+              difference to the lives of people impacted by brain injury and their families. That same passion still
+              drives us today.
+            </p>
+            <p>
+              We provide tailored information, services and support for Australians with brain injury, their carers,
+              family members and organisations. By connecting people to support networks and the right organisations,
+              we influence awareness and change for those most in need.
+            </p>
+
+            <figure className="about-gallery">
+              <img className="img-rounded about-gallery-main" src={GALLERY[photo].src} alt={GALLERY[photo].alt} />
+              <div className="about-gallery-thumbs" role="group" aria-label="Choose a photo">
+                {GALLERY.map((g, i) => (
+                  <button key={g.src} type="button" aria-pressed={i === photo} onClick={() => setPhoto(i)}>
+                    <img src={g.src} alt="" />
+                    <span className="visually-hidden">Show photo {i + 1}: {g.alt}</span>
+                  </button>
+                ))}
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
+            </figure>
 
-      <section className="section-sand py-5">
-        <div className="container">
-          <h2 className="mb-4">Our values</h2>
-          <div className="row g-3">
-            {VALUES.map((v) => (
-              <div className="col-md-6 col-lg-3" key={v.title}>
-                <div className="card h-100 p-4">
-                  <h3 className="h5">{v.title}</h3>
-                  <p className="mb-0">{v.text}</p>
+            <h2>Our Mission</h2>
+            <p className="fw-bold">Reach, Connect and Support.</p>
+            <p>
+              Our mission is to support people impacted by brain injury by connecting communities, offering support
+              services, running networking events, and linking brain injury survivors and those affected by brain injury
+              with service providers.
+            </p>
+
+            <h2>Our Vision</h2>
+            <p>To raise awareness and drive positive change for our community and wider society through education.</p>
+
+            <h2>Our Values</h2>
+            <div className="row g-3 not-prose">
+              {VALUES.map((v) => (
+                <div className="col-sm-6" key={v.title}>
+                  <div className="about-value">
+                    <h3 className="h5">{v.title}</h3>
+                    <p className="mb-0">{v.text}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+              ))}
+            </div>
 
-      <section className="py-5">
-        <div className="container text-center">
-          <h2>Be part of our community</h2>
-          <p className="fs-5 text-muted">
-            Membership is free for people affected by brain injury and their families.
-          </p>
-          <div className="d-flex flex-wrap gap-3 justify-content-center">
-            <Link to="/register" className="btn btn-secondary btn-lg">
-              Join as a Member
-            </Link>
-            <Link to="/events" className="btn btn-outline-primary btn-lg">
-              See upcoming events
-            </Link>
+            <div className="card-navy about-join">
+              <h2 className="h3 mt-0">Be part of our community</h2>
+              <p>Membership is free for people affected by brain injury and their families.</p>
+              <Link to="/register" className="btn btn-light-pill">
+                Join as a member
+              </Link>
+            </div>
+          </div>
+          <div className="col-lg-4">
+            <PageSidebar />
           </div>
         </div>
-      </section>
+      </div>
     </div>
   );
 }

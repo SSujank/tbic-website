@@ -27,8 +27,8 @@ export default function SiteFooter() {
         <div className="row g-4">
           <div className="col-lg-5">
             <Link to="/" className="site-footer-brand">
-              <Logo />
-              <span>The Brain Injury Community</span>
+              <Logo size="lg" />
+              <span className="visually-hidden">The Brain Injury Community – home</span>
             </Link>
             <p>
               Established to provide a link for people with a brain injury, their loved ones, their
@@ -71,6 +71,9 @@ export default function SiteFooter() {
               </li>
               <li className="mb-2">
                 <Link to="/community">Community forum</Link>
+              </li>
+              <li className="mb-2">
+                <Link to="/research">Research</Link>
               </li>
               <li className="mb-2">
                 <Link to="/donate">Donate</Link>

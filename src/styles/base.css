@@ -13,9 +13,9 @@ html[data-text-size='larger'] {
 
 /* A thick, high-contrast focus ring for keyboard users */
 :focus-visible {
-  outline: 3px solid var(--tbic-gold) !important;
+  outline: 3px solid var(--tbic-navy) !important;
   outline-offset: 2px;
-  box-shadow: 0 0 0 5px var(--tbic-deep) !important;
+  box-shadow: 0 0 0 6px #9fe3de !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -32,16 +32,32 @@ a {
   text-underline-offset: 0.2em;
 }
 
-/* Gold buttons always use dark text for contrast */
+/* Navy "secondary" buttons (Donate etc.) */
 .btn-secondary,
 .btn-secondary:hover,
 .btn-secondary:focus,
 .btn-secondary:active {
-  color: var(--tbic-deep) !important;
+  color: #fff !important;
 }
 .btn-secondary:hover {
-  background-color: var(--tbic-gold-dark);
-  border-color: var(--tbic-gold-dark);
+  background-color: #1e2c78;
+  border-color: #1e2c78;
+}
+
+/* White pill button for dark/gradient panels (like "Donate today" on the TBIC site) */
+.btn-light-pill {
+  background: #fff;
+  color: var(--tbic-teal);
+  border: 2px solid #fff;
+  font-weight: 700;
+}
+.btn-light-pill:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.card {
+  border-radius: var(--tbic-radius-lg);
 }
 .btn {
   min-height: 44px; /* comfortable touch target */

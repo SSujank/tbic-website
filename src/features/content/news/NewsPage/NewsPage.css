@@ -1,1 +1,10 @@
 /* NewsPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+
+.news-card-link {
+  color: #24675f;
+  text-decoration: none;
+  font-weight: 800;
+}
+.news-card-link:hover {
+  text-decoration: underline;
+}

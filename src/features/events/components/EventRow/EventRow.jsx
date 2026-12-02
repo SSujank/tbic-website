@@ -16,6 +16,7 @@ export default function EventRow({ event, myStatus, onRegister, active }) {
   return (
     <article className={`card card-hover ${active ? 'border-secondary border-2' : ''}`}>
       <div className="card-body d-flex flex-wrap flex-md-nowrap align-items-center gap-3 gap-md-4 p-3 p-md-4">
+        {event.image && <img className="event-row-img" src={event.image} alt="" loading="lazy" />}
         <div className="event-row-date">
           <div className="text-muted text-uppercase small fw-semibold">
             {formatDate(event.date, { month: 'short' })}
@@ -24,7 +25,7 @@ export default function EventRow({ event, myStatus, onRegister, active }) {
         </div>
         <div className="flex-grow-1">
           <h2 className="h5 mb-1">
-            <Link to={`/events/${event.id}`} className="text-dark text-decoration-none">
+            <Link to={`/events/${event.id}`} className="event-row-title">
               {event.title}
             </Link>
           </h2>

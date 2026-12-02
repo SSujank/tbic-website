@@ -1,0 +1,45 @@
+.page-sidebar {
+  display: grid;
+  gap: 2.5rem;
+  align-content: start;
+}
+.page-sidebar-block h2 {
+  font-size: 1.4rem;
+  color: var(--tbic-ink);
+}
+
+.sidebar-events {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+.sidebar-events li {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.sidebar-events a {
+  color: var(--tbic-ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.sidebar-events a:hover {
+  color: var(--tbic-teal);
+  text-decoration: underline;
+}
+.sidebar-events-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 2.75rem;
+  line-height: 1.1;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--tbic-muted);
+}
+.sidebar-events-date strong {
+  font-size: 1.6rem;
+  color: var(--tbic-navy);
+}

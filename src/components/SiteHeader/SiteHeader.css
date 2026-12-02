@@ -7,7 +7,7 @@
 
 /* ---------- Top bar ---------- */
 .site-topbar {
-  background: var(--tbic-deep);
+  background: var(--tbic-gradient);
   color: #fff;
   font-size: 0.9rem;
   padding: 0.25rem 0;
@@ -48,18 +48,12 @@
   }
 }
 
+
 .site-brand {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
   margin-right: auto;
-  color: var(--tbic-deep);
-  font-weight: 800;
-  font-size: 1.15rem;
   text-decoration: none;
-}
-.site-brand:hover {
-  color: var(--tbic-deep);
 }
 @media (min-width: 1400px) {
   .site-brand {
@@ -93,7 +87,7 @@
 }
 .site-header .nav-link.active {
   color: var(--tbic-green);
-  border-bottom-color: var(--tbic-gold);
+  border-bottom-color: var(--tbic-teal-bright);
 }
 
 .site-header-actions {
@@ -109,11 +103,13 @@
 
 /* Mobile / tablet menu */
 .mobile-nav {
-  background: #fff;
-  border-top: 1px solid var(--tbic-border);
+  background: var(--tbic-teal);
 }
-.mobile-nav .nav-link {
-  font-size: 1.25rem;
+.mobile-nav .nav-link,
+.site-header .mobile-nav .nav-link {
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 1.2rem;
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
 }
@@ -138,4 +134,16 @@
   padding: 0.5rem 1rem;
   margin-bottom: 0.5rem;
   border-bottom: 1px solid var(--tbic-border);
+}
+
+.site-header .mobile-nav .nav-link.active,
+.site-header .mobile-nav .nav-link:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+.site-header .mobile-nav .nav-link {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
 }

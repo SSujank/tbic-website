@@ -12,7 +12,14 @@
   line-height: 1.4;
 }
 .size-btn[aria-pressed='true'] {
-  background: var(--tbic-gold);
+  background: var(--tbic-teal-bright);
   color: var(--tbic-deep);
-  border-color: var(--tbic-gold);
+  border-color: var(--tbic-teal-bright);
+}
+
+/* Selected size: white pill with navy text, readable on the gradient bar */
+.size-btn[aria-pressed='true'] {
+  background: #fff !important;
+  border-color: #fff !important;
+  color: var(--tbic-navy) !important;
 }

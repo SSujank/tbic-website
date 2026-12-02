@@ -1,1 +1,55 @@
-/* AboutPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* AboutPage — styles that only this page uses. */
+.about-body {
+  max-width: none;
+}
+.about-body h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #24675f;
+}
+
+.about-gallery {
+  margin: 2rem 0;
+}
+.about-gallery-main {
+  aspect-ratio: 16 / 10;
+}
+.about-gallery-thumbs {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+.about-gallery-thumbs button {
+  padding: 0;
+  border: 3px solid transparent;
+  border-radius: 0.75rem;
+  background: none;
+  overflow: hidden;
+}
+.about-gallery-thumbs button[aria-pressed='true'] {
+  border-color: var(--tbic-teal);
+}
+.about-gallery-thumbs img {
+  display: block;
+  width: 6rem;
+  height: 4rem;
+  object-fit: cover;
+}
+
+.about-value {
+  height: 100%;
+  padding: 1.25rem;
+  border-radius: var(--tbic-radius);
+  background: var(--tbic-aqua);
+  font-size: 1rem;
+}
+.about-value h3 {
+  margin-top: 0;
+  color: var(--tbic-navy);
+}
+
+.about-join {
+  margin-top: 2.5rem;
+  padding: 2rem;
+}

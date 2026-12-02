@@ -11,5 +11,5 @@
 }
 .auth-tab.active {
   color: var(--tbic-green);
-  border-bottom-color: var(--tbic-gold);
+  border-bottom-color: var(--tbic-teal-bright);
 }

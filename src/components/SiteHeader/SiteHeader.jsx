@@ -45,9 +45,7 @@ export default function SiteHeader() {
         <div className="container site-header-inner">
           <Link to="/" className="site-brand">
             <Logo />
-            <span className="text-nowrap">
-              The Brain Injury<span className="d-none d-sm-inline"> Community</span>
-            </span>
+            <span className="visually-hidden">The Brain Injury Community – home</span>
           </Link>
 
           <nav className="site-nav d-none d-xxl-flex" aria-label="Main">
@@ -109,14 +107,19 @@ export default function SiteHeader() {
                   </NavLink>
                 </li>
               ))}
+              <li className="nav-item">
+                <NavLink to="/research" className="nav-link">
+                  Be a part of the research of Brain Injury
+                </NavLink>
+              </li>
               <li className="nav-item d-sm-none">
                 <NavLink to="/search" className="nav-link">
                   Search
                 </NavLink>
               </li>
-              <li className="nav-item d-sm-none py-2">
-                <Link to="/donate" className="btn btn-secondary w-100">
-                  Donate
+              <li className="nav-item py-3">
+                <Link to="/donate" className="btn btn-light-pill">
+                  Make a Donation
                 </Link>
               </li>
             </ul>

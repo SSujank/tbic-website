@@ -1,6 +1,113 @@
-/* HomePage — styles that only this page uses. Shared styles: src/styles and src/components. */
-/* Taller banner on the home page */
-.page-home .hero {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
+/* HomePage — layout follows the current TBIC website, using the logo's teal and navy. */
+
+/* Welcome */
+.home-hero {
+  padding: 3rem 0 4rem;
+  background: #fff;
+}
+.home-hero-title {
+  font-size: clamp(2.4rem, 5vw, 3.9rem);
+  font-weight: 800;
+  line-height: 1.08;
+  color: #24675f;
+  margin-bottom: 1.5rem;
+}
+.home-hero-lead {
+  font-size: 1.2rem;
+  max-width: 34rem;
+  margin-bottom: 2rem;
+}
+
+/* Alternating photo + text rows */
+.home-features {
+  padding: 5rem 0;
+}
+.home-feature + .home-feature {
+  margin-top: 5rem;
+}
+.home-feature-title {
+  font-size: clamp(2rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  color: #24675f;
+}
+.home-feature-img {
+  aspect-ratio: 4 / 3;
+}
+
+/* Donate / Volunteer */
+.home-cta {
+  padding: 5rem 0;
+}
+.home-cta-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 2.5rem;
+}
+.home-cta-card h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+/* Events + news lists */
+.home-list {
+  padding: 5rem 0;
+}
+.home-list-title {
+  font-size: clamp(2rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  color: var(--tbic-ink);
+  margin-bottom: 2rem;
+}
+.home-card-title {
+  font-weight: 800;
+}
+.home-card-title a {
+  color: #24675f;
+  text-decoration: none;
+}
+.home-card-title a:hover {
+  text-decoration: underline;
+}
+.home-date-pill {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+  border-radius: 0.6rem;
+  padding: 0.3rem 0.7rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+.home-date-pill strong {
+  font-size: 1.4rem;
+  color: var(--tbic-navy);
+}
+
+/* Award strip */
+.home-award {
+  padding: 3rem 0 4rem;
+}
+.home-award-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  max-width: 52rem;
+  margin: 0 auto;
+}
+.home-award-inner img {
+  width: 9rem;
+  height: auto;
+}
+.home-award-inner > div {
+  flex: 1 1 18rem;
+}
+.home-feature-flyer {
+  object-position: top;
+  background: #fff;
 }

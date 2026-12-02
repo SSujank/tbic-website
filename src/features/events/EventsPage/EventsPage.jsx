@@ -6,6 +6,7 @@ import { isPast } from '@/lib/format';
 import { EmptyState, ErrorAlert, Loading, useTitle } from '@/components/ui';
 import EventRow from '@/features/events/components/EventRow/EventRow';
 import EventRegisterPanel from '@/features/events/components/EventRegisterPanel/EventRegisterPanel';
+import PageHero from '@/components/PageHero/PageHero';
 import './EventsPage.css';
 
 const FILTERS = [
@@ -54,14 +55,14 @@ export default function EventsPage() {
 
   return (
     <div className="page-events">
-      <section className="section-sand py-5">
+      <PageHero
+        title="Events"
+        lead="Community picnics, workshops and member events. Browse what's coming up and register online — confirmation and reminders are sent straight to your inbox."
+        image="/images/picnic-lunch.jpg"
+        imageAlt="Members sharing a picnic lunch together"
+      />
+      <section className="section-aqua py-4">
         <div className="container">
-          <span className="eyebrow bg-white">Events</span>
-          <h1>Community picnics, workshops &amp; member events</h1>
-          <p className="lead text-muted mb-4 mw-44">
-            Browse what's coming up and register online — confirmation and reminders are sent
-            straight to your inbox.
-          </p>
           <div className="d-flex flex-wrap gap-3 align-items-center">
             <div className="pill-tabs" role="group" aria-label="Filter events">
               {FILTERS.map((f) => (

@@ -13,7 +13,7 @@
   background: linear-gradient(180deg, #2a8a79, var(--tbic-green));
 }
 .bar-chart .bar.current {
-  background: linear-gradient(180deg, var(--tbic-gold), #ce841e);
+  background: linear-gradient(180deg, var(--tbic-teal-bright), #ce841e);
 }
 .bar-chart-labels {
   display: flex;

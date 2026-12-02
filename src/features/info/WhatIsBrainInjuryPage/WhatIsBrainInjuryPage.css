@@ -1,1 +1,39 @@
-/* WhatIsBrainInjuryPage — styles that only this page uses. Shared styles: src/styles and src/components. */
+/* WhatIsBrainInjuryPage — styles that only this page uses. */
+.info-body {
+  max-width: none;
+}
+.info-body h2 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #24675f;
+}
+
+.info-causes > div {
+  margin-bottom: 1.1rem;
+}
+.info-causes dt {
+  font-weight: 700;
+}
+.info-causes dd {
+  margin: 0;
+}
+
+.info-effect {
+  height: 100%;
+  padding: 1.1rem 1.25rem;
+  border-radius: var(--tbic-radius);
+  background: var(--tbic-aqua);
+  font-size: 1rem;
+}
+.info-effect h3 {
+  margin-top: 0;
+  color: var(--tbic-navy);
+}
+
+.info-help {
+  margin-top: 2.5rem;
+  padding: 1.75rem;
+  border: 2px solid #f2b8b5;
+  border-radius: var(--tbic-radius-lg);
+  background: #fff7f6;
+}

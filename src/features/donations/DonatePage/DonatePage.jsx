@@ -8,6 +8,7 @@ import { formatMoney } from '@/lib/format';
 import { ErrorAlert, Field, fieldProps, useTitle } from '@/components/ui';
 import { focusFirstError, isEmail, required, validate } from '@/components/ui/validation';
 import Icon from '@/components/Icon/Icon';
+import PageHero from '@/components/PageHero/PageHero';
 import './DonatePage.css';
 
 const PRESETS = [25, 50, 100, 250];
@@ -115,16 +116,12 @@ export default function DonatePage() {
 
   return (
     <div className="page-donate">
-      <section className="hero py-5 text-center">
-        <div className="container py-lg-3 position-relative">
-          <span className="eyebrow eyebrow-dark">Make a Donation</span>
-          <h1 className="display-6 fw-bold">Your generosity changes lives</h1>
-          <p className="lead mx-auto mw-38">
-            All donations over $2 are tax deductible. Choose a one-off gift or become a monthly
-            supporter.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Make a Donation"
+        lead="Your generosity changes lives. All donations over $2 are tax deductible — choose a one-off gift or become a monthly supporter."
+        image="/images/picnic-games.jpg"
+        imageAlt="Members enjoying games at a TBIC picnic"
+      />
 
       <div className="container py-5">
         <div className="row g-4 justify-content-center">

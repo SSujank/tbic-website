@@ -1,5 +1,17 @@
 [
   {
+    "id": 7,
+    "title": "Learn the F.A.S.T. signs of stroke",
+    "categoryId": 1,
+    "format": "Checklist",
+    "minutes": 2,
+    "date": "@-5",
+    "status": "published",
+    "image": "/images/fast-stroke-signs.jpg",
+    "summary": "Stroke is a common cause of acquired brain injury. Knowing the signs and acting fast saves lives.",
+    "body": "Stroke is one of the most common causes of acquired brain injury. Acting quickly can reduce damage to the brain.\n\n## Face\nCheck their face. Has their mouth drooped?\n\n## Arms\nCan they lift both arms?\n\n## Speech\nIs their speech slurred? Do they understand you?\n\n## Time\nTime is critical. If you see any of these signs, call 000 straight away."
+  },
+  {
     "id": 1,
     "title": "Managing fatigue after brain injury",
     "categoryId": 1,
